@@ -12,6 +12,14 @@ It ships alongside [`pil-agent-plugin`](../../README.md) in the same repository
 and marketplace. `pil-agent-plugin` stays the image-measurement plugin;
 `blender-inspect` is the home of the Blender tools.
 
+## Install
+
+```
+/plugin install blender-inspect --marketplace bsmi021/pil-agent-plugin
+```
+
+Needs Claude Code 2.1.275 or later.
+
 ## Privacy and data sent
 
 Everything runs locally in a headless Blender process. The plugin has no
@@ -53,6 +61,11 @@ uv run pytest -q plugins/blender-inspect/tests
 ```
 
 ## Status
+
+**0.1.3 — skill tags as plain text.** Each skill's `metadata.tags` is now a
+comma-separated string instead of a YAML list, because the Claude plugin
+directory only accepts text values there. The README gained a one-line install
+command. Tools are unchanged apart from the version number.
 
 **0.1.2 — skill metadata cleanup.** Following a NVIDIA SkillEvaluator Tier 1
 pass, both skills gained `metadata.author` and `metadata.tags`, and the

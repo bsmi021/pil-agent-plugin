@@ -10,7 +10,7 @@ import sys
 import tempfile
 from pathlib import Path
 
-TOOL_VERSION = "0.10.3"
+TOOL_VERSION = "0.10.4"
 
 
 class ReviewManifestError(ValueError):

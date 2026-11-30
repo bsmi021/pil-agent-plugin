@@ -751,6 +751,11 @@ does not fail loudly, it quietly costs 36% of the margin.
 
 ## Status
 
+**0.10.4 — skill tags as plain text.** Each skill's `metadata.tags` is now a
+comma-separated string instead of a YAML list, because the Claude plugin
+directory only accepts text values there. Descriptions and tools are unchanged
+apart from the version number.
+
 **0.10.3 — SkillEvaluator pass: metadata cleanup and a camera-vs-geometry rule.**
 Following a NVIDIA SkillEvaluator run, all four skills gained
 `metadata.author` and `metadata.tags`, and the double quotes in the
